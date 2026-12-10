@@ -17,6 +17,53 @@ delete from class;
 delete from staff;
 delete from store;
 
+prompt inserting into store:
+
+insert into store (store_id, location, store_hours)
+values (00001, 'Arcata', 09:00-18:30);
+
+insert into store (store_id, location, store_hours)
+values (00002, 'San Francisco', 08:00-17:30);
+
+insert into store (store_id, location, store_hours)
+values (00003, 'New York', 09:00-20:00);
+
+insert into store (store_id, location, store_hours)
+values (00004, 'Houston', 10:00-19:30);
+
+insert into store (store_id, location, store_hours)
+values (00005, 'Chicago', 08:00-16:00);
+
+insert into store (store_id, location, store_hours)
+values (00006, 'Los Angeles', 09:00-18:00);
+
+insert into store (store_id, location, store_hours)
+values (00007, 'Brooklyn', 10:00-20:00);
+
+insert into store (store_id, location, store_hours)
+values (00008, 'Guangzhou', 08:00-16:45);
+
+insert into store (store_id, location, store_hours)
+values (00009, 'Lagos', 09:30-18:30);
+
+insert into store (store_id, location, store_hours)
+values (00010, 'Chengdu', 09:30-18:30);
+
+insert into store (store_id, location, store_hours)
+values (00011, 'Mumbai', 10:00-18:30);
+
+insert into store (store_id, location, store_hours)
+values (00012, 'Sao Paulo', 011:00-18:55);
+
+insert into store (store_id, location, store_hours)
+values (00013, 'Tokyo', 08:15-14:30);
+
+insert into store (store_id, location, store_hours)
+values (00014, 'Paris', 09:00-18:00);
+
+insert into store (store_id, location, store_hours)
+values (00015, 'Venice', 09:30-17:30);
+
 -- Need numbers in the table!
 begin
     for id in 1..4 loop
