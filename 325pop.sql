@@ -64,7 +64,6 @@ values (00014, 'Paris', 09:00-18:00);
 insert into store (store_id, location, store_hours)
 values (00015, 'Venice', 09:30-17:30);
 
--- Need numbers in the table!
 -- Need numbers in the tables!
 begin
     for id in 1..4 loop
