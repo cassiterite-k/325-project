@@ -19,50 +19,50 @@ delete from store;
 
 prompt inserting into store:
 
-insert into store (store_id, location, store_hours)
-values (00001, 'Arcata', 09:00-18:30);
+insert into store (store_id, location, store_hrs)
+values ('00001', 'Arcata', '09:00-18:30');
 
-insert into store (store_id, location, store_hours)
-values (00002, 'San Francisco', 08:00-17:30);
+insert into store (store_id, location, store_hrs)
+values ('00002', 'San Francisco', '08:00-17:30');
 
-insert into store (store_id, location, store_hours)
-values (00003, 'New York', 09:00-20:00);
+insert into store (store_id, location, store_hrs)
+values ('00003', 'New York', '09:00-20:00');
 
-insert into store (store_id, location, store_hours)
-values (00004, 'Houston', 10:00-19:30);
+insert into store (store_id, location, store_hrs)
+values ('00004', 'Houston', '10:00-19:30');
 
-insert into store (store_id, location, store_hours)
-values (00005, 'Chicago', 08:00-16:00);
+insert into store (store_id, location, store_hrs)
+values ('00005', 'Chicago', '08:00-16:00');
 
-insert into store (store_id, location, store_hours)
-values (00006, 'Los Angeles', 09:00-18:00);
+insert into store (store_id, location, store_hrs)
+values ('00006', 'Los Angeles', '09:00-18:00');
 
-insert into store (store_id, location, store_hours)
-values (00007, 'Brooklyn', 10:00-20:00);
+insert into store (store_id, location, store_hrs)
+values ('00007', 'Brooklyn', '10:00-20:00');
 
-insert into store (store_id, location, store_hours)
-values (00008, 'Guangzhou', 08:00-16:45);
+insert into store (store_id, location, store_hrs)
+values ('00008', 'Guangzhou', '08:00-16:45');
 
-insert into store (store_id, location, store_hours)
-values (00009, 'Lagos', 09:30-18:30);
+insert into store (store_id, location, store_hrs)
+values ('00009', 'Lagos', '09:30-18:30');
 
-insert into store (store_id, location, store_hours)
-values (00010, 'Chengdu', 09:30-18:30);
+insert into store (store_id, location, store_hrs)
+values ('00010', 'Chengdu', '09:30-18:30');
 
-insert into store (store_id, location, store_hours)
-values (00011, 'Mumbai', 10:00-18:30);
+insert into store (store_id, location, store_hrs)
+values ('00011', 'Mumbai', '10:00-18:30');
 
-insert into store (store_id, location, store_hours)
-values (00012, 'Sao Paulo', 011:00-18:55);
+insert into store (store_id, location, store_hrs)
+values ('00012', 'Sao Paulo', '011:00-18:55');
 
-insert into store (store_id, location, store_hours)
-values (00013, 'Tokyo', 08:15-14:30);
+insert into store (store_id, location, store_hrs)
+values ('00013', 'Tokyo', '08:15-14:30');
 
-insert into store (store_id, location, store_hours)
-values (00014, 'Paris', 09:00-18:00);
+insert into store (store_id, location, store_hrs)
+values ('00014', 'Paris', '09:00-18:00');
 
-insert into store (store_id, location, store_hours)
-values (00015, 'Venice', 09:30-17:30);
+insert into store (store_id, location, store_hrs)
+values ('00015', 'Venice', '09:30-17:30');
 
 prompt inserting into client and staff
 -- Need numbers in the tables!
@@ -74,7 +74,7 @@ begin
     for id in 1..4 loop
 	insert into staff (staff_id, is_teacher, is_artist, staff_fname, staff_lname, art_dcpln, salary, store_id, staff_email, staff_phone) 
         values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
-    --end loop;
+    end loop;
 end;
 /
 
