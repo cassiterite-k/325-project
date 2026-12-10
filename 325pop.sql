@@ -51,5 +51,10 @@ set client_fname = 'Jaimee',
     client_email = 'jast@gmail.com'
 where client_id  = '00004';
 
-
+update staff
+set staff_fname = '',
+    staff_lname = '',
+    art_dcpln   = '',
+    staff_email = ''
+where staff_id  = '';
 
