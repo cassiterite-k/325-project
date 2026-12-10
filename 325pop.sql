@@ -142,7 +142,34 @@ insert into class (class_id, class_name, class_cost)
 values ('00105','Color Theory', 50);
 
 insert into class (class_id, class_name, class_cost)
-values ('00106','', 50);
+values ('00202','Advanced Sculpture', 110);
+
+insert into class (class_id, class_name, class_cost)
+values ('00201','Charcoal Drawing', 75);
+
+insert into class (class_id, class_name, class_cost)
+values ('00203','Acrylic Painting', 80);
+
+insert into class (class_id, class_name, class_cost)
+values ('00213','Watercolor Painting', 70);
+
+insert into class (class_id, class_name, class_cost)
+values ('00106','Shape and Space', 50);
+
+insert into class (class_id, class_name, class_cost)
+values ('00204','Intermediate Animation', 65);
+
+insert into class (class_id, class_name, class_cost)
+values ('00214','Advanced Animation', 70);
+
+insert into class (class_id, class_name, class_cost)
+values ('00107','Collage and Scrapbooking', 50);
+
+insert into class (class_id, class_name, class_cost)
+values ('00108','Woodcarving', 90);
+
+insert into class (class_id, class_name, class_cost)
+values ('00302','Stone Sculpture', 150);
 
 prompt inserting into teacher
 
