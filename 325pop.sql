@@ -64,6 +64,7 @@ values (00014, 'Paris', 09:00-18:00);
 insert into store (store_id, location, store_hours)
 values (00015, 'Venice', 09:30-17:30);
 
+prompt inserting into client and staff
 -- Need numbers in the tables!
 begin
     for id in 1..4 loop
@@ -123,3 +124,22 @@ set staff_fname = '',
     staff_email = ''
 where staff_id  = '';
 
+prompt inserting into teacher
+	
+prompt inserting into artist
+	
+prompt inserting into artist_works
+
+prompt inserting into student
+	
+prompt inserting into student_class_enrolled
+	
+prompt inserting into items_purchased 
+	
+prompt inserting into store_classes_offered 
+	
+prompt inserting into inventory
+	
+prompt inserting into item
+	
+prompt inserting into item_colors
