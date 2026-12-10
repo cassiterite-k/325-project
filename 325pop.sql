@@ -32,19 +32,23 @@ end;
 
 update client
 set client_fname = 'Eveline',
-    client_lname = 'Stevens'
+    client_lname = 'Stevens',
+    client_email = 'estev@gmail.com'
 where client_id  = '00001';
 update client
 set client_fname = 'Megan',
-    client_lname = 'Astoria'
+    client_lname = 'Astoria',
+    client_email = 'mast@gmail.com'
 where client_id  = '00002';
 update client
 set client_fname = 'Phil',
-    client_lname = 'Sloan'
+    client_lname = 'Sloan',
+    client_email = 'psloan@gmail.com'
 where client_id  = '00003';
 update client
 set client_fname = 'Jaimee',
-    client_lname = 'Astoria'
+    client_lname = 'Astoria',
+    client_email = 'jast@gmail.com'
 where client_id  = '00004';
 
 
