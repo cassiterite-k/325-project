@@ -126,24 +126,62 @@ where staff_id  = '00004';
 
 prompt inserting into class
 
+insert into class (class_id, class_name, class_cost)
+values ('00101','Intro to Drawing', 40);
+
+insert into class (class_id, class_name, class_cost)
+values ('00102','Intro to Pottery', 100);
+
+insert into class (class_id, class_name, class_cost)
+values ('00103','Intro to Painting', 80);
+
+insert into class (class_id, class_name, class_cost)
+values ('00104','Intro to Animation', 60);
+
+insert into class (class_id, class_name, class_cost)
+values ('00105','Color Theory', 50);
+
+insert into class (class_id, class_name, class_cost)
+values ('00106','', 50);
+
 prompt inserting into teacher
+
+
 	
 prompt inserting into artist
+
+	
 	
 prompt inserting into artist_works
 
+	
+
 prompt inserting into student
 
+	
+
 prompt inserting into customer
+
+	
 	
 prompt inserting into student_class_enrolled
+
+	
 	
 prompt inserting into items_purchased 
+
+	
 	
 prompt inserting into store_classes_offered 
+
+	
 	
 prompt inserting into inventory
+
+	
 	
 prompt inserting into item
+
+	
 	
 prompt inserting into item_colors
