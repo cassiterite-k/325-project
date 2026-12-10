@@ -27,9 +27,9 @@ drop table item_colors            cascade constraints;
 --  Connected to classes through store_classes_offered
 --  Connected to items through an inventory
 create table store (
-    store_id    char(5)      ,
-    location    varchar2(20) ,
-    store_hrs   timestamp    ,
+    store_id    char(5) not null ,
+    location    varchar2(20) not null ,
+    store_hrs   varchar2(11) not null check (regexp_like(flight_time, '[0-9]{2}:[0-9]{2}-[0-9]{2}:[0-9]{2}')) ,
     primary key (store_id)
 );
 
@@ -67,7 +67,7 @@ create table teacher (
     staff_id          char(5)     ,
     class_id          char(5)     ,
     crim_rec          number(1,0) ,
-    offc_hrs          timestamp   ,
+    offc_hrs          varchar2(11) not null check (regexp_like(flight_time, '[0-9]{2}:[0-9]{2}-[0-9]{2}:[0-9]{2}')) ,
     primary key       (staff_id)  ,
     foreign key       (staff_id)
      references staff (staff_id)  ,
