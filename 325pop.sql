@@ -99,6 +99,24 @@ set client_fname = 'Jaimee',
 where client_id  = '00004';
 
 update staff
+set staff_fname = 'Marge',
+    staff_lname = 'Angelia',
+    art_dcpln   = 'Sculpture',
+    staff_email = 'mangle@gmail.com'
+where staff_id  = '';
+update staff
+set staff_fname = '',
+    staff_lname = '',
+    art_dcpln   = '',
+    staff_email = ''
+where staff_id  = '';
+update staff
+set staff_fname = '',
+    staff_lname = '',
+    art_dcpln   = '',
+    staff_email = ''
+where staff_id  = '';
+update staff
 set staff_fname = '',
     staff_lname = '',
     art_dcpln   = '',
