@@ -124,6 +124,8 @@ set staff_fname = 'Berry',
     staff_email = 'bcael@gmail.com'
 where staff_id  = '00004';
 
+prompt inserting into class
+
 prompt inserting into teacher
 	
 prompt inserting into artist
@@ -131,6 +133,8 @@ prompt inserting into artist
 prompt inserting into artist_works
 
 prompt inserting into student
+
+prompt inserting into customer
 	
 prompt inserting into student_class_enrolled
 	
