@@ -53,7 +53,7 @@ insert into store (store_id, location, store_hrs)
 values ('00011', 'Mumbai', '10:00-18:30');
 
 insert into store (store_id, location, store_hrs)
-values ('00012', 'Sao Paulo', '011:00-18:55');
+values ('00012', 'Sao Paulo', '11:00-18:55');
 
 insert into store (store_id, location, store_hrs)
 values ('00013', 'Tokyo', '08:15-14:30');
@@ -73,7 +73,7 @@ begin
     end loop;
     for id in 1..4 loop
 	insert into staff (staff_id, is_teacher, is_artist, staff_fname, staff_lname, art_dcpln, salary, store_id, staff_email, staff_phone) 
-        values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
+        values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id, 'fm00000'), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     end loop;
 end;
 /
