@@ -21,11 +21,11 @@ delete from store;
 begin
     for id in 1..4 loop
         insert into client (client_id, is_student, is_customer, client_fname, client_lname, acct_bal, client_email, client_phone) 
-        values (to_char(id, '00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', DBMS_RANDOM.VALUE(11111, 99999), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), '0000000000'));
+        values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', DBMS_RANDOM.VALUE(11111, 99999), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     end loop;
     --for id in 1..4 loop
 	--insert into staff (staff_id, is_teacher, is_artist, staff_fname, staff_lname, art_dcpln, salary, store_id, staff_email, staff_phone) 
-        --values (to_char(id, '00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), '0000000000'));
+        --values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     --end loop;
 end;
 /

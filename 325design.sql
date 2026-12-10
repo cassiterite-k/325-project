@@ -36,7 +36,7 @@ create table store (
 -- Staff: Holds information about staff members
 --  Can be a teacher or an artist, inclusive.
 create table staff (
-    staff_id    char(6)               ,
+    staff_id    char(5)               ,
     is_teacher  number(1,0)           ,
     is_artist   number(1,0)           ,
     staff_fname varchar2(10) not null ,
@@ -45,7 +45,7 @@ create table staff (
     salary      number       not null ,
     store_id    char(5)      not null ,
     staff_email varchar2(40)          ,
-    staff_phone char(11)              ,
+    staff_phone char(10)              ,
     primary key (staff_id)            ,
     foreign key (store_id) 
      references store (store_id)
@@ -89,14 +89,14 @@ create table artist (
 -- Client: Info about clients.
 --  Can be student or customer, inclusive.
 create table client (
-    client_id    char(6)      ,
+    client_id    char(5)      ,
     is_student   number(1,0)  ,
     is_customer  number(1,0)  ,
     client_fname char(10)     ,
     client_lname char(10)     ,
     acct_bal     number       ,
     client_email varchar2(40) ,
-    client_phone char(11)     ,
+    client_phone char(10)     ,
     primary key  (client_id)
 );
 
