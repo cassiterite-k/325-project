@@ -7,21 +7,21 @@
 -- -------------------
 
 -- Drop all tables
-drop table class                  cascade constraints;
-drop table staff                  cascade constraints;
-drop table teacher                cascade constraints;
-drop table artist                 cascade constraints;
-drop table artist_works           cascade constraints;
-drop table client                 cascade constraints;
-drop table student                cascade constraints;
-drop table student_class_enrolled cascade constraints;
-drop table customer               cascade constraints;
-drop table items_purchased        cascade constraints;
-drop table store                  cascade constraints;
-drop table store_classes_offered  cascade constraints;
-drop table inventory              cascade constraints;
-drop table item                   cascade constraints;
 drop table item_colors            cascade constraints;
+drop table item                   cascade constraints;
+drop table inventory              cascade constraints;
+drop table store_classes_offered  cascade constraints;
+drop table store                  cascade constraints;
+drop table items_purchased        cascade constraints;
+drop table customer               cascade constraints;
+drop table student_class_enrolled cascade constraints;
+drop table student                cascade constraints;
+drop table client                 cascade constraints;
+drop table artist_works           cascade constraints;
+drop table artist                 cascade constraints;
+drop table teacher                cascade constraints;
+drop table staff                  cascade constraints;
+drop table class                  cascade constraints;
 
 -- Store: holds locations and hours for established stores
 --  Connected to classes through store_classes_offered
