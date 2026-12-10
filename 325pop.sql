@@ -103,23 +103,23 @@ set staff_fname = 'Marge',
     staff_lname = 'Angelia',
     art_dcpln   = 'Sculpture',
     staff_email = 'mangle@gmail.com'
-where staff_id  = '';
+where staff_id  = '00001';
 update staff
-set staff_fname = '',
-    staff_lname = '',
-    art_dcpln   = '',
-    staff_email = ''
-where staff_id  = '';
+set staff_fname = 'Tex',
+    staff_lname = 'Karly',
+    art_dcpln   = 'Animation',
+    staff_email = 'tkarl@gmail.com'
+where staff_id  = '00002';
 update staff
-set staff_fname = '',
-    staff_lname = '',
-    art_dcpln   = '',
-    staff_email = ''
-where staff_id  = '';
+set staff_fname = 'Laurie',
+    staff_lname = 'Tigre',
+    art_dcpln   = 'Pottery',
+    staff_email = 'ltig@gmail.com'
+where staff_id  = '00003';
 update staff
-set staff_fname = '',
-    staff_lname = '',
-    art_dcpln   = '',
-    staff_email = ''
-where staff_id  = '';
+set staff_fname = 'Berry',
+    staff_lname = 'Caelie',
+    art_dcpln   = 'Sculpture',
+    staff_email = 'bcael@gmail.com'
+where staff_id  = '00004';
 
