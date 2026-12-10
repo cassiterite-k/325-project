@@ -1,3 +1,22 @@
+-- Cass Krosby, Drew Xavier, Maya Evarakes
+-- CS325 Project Table Population
+
+delete from item_colors;
+delete from inventory;
+delete from store_classes_offered;
+delete from items_purchased;
+delete from customer;
+delete from student_class_enrolled;
+delete from student;
+delete from client;
+delete from artist_works;
+delete from artist;
+delete from teacher;
+delete from item;
+delete from class;
+delete from staff;
+delete from store;
+
 -- Need numbers in the table!
 begin
     for id in 1..4 loop
@@ -10,3 +29,6 @@ begin
     end loop;
 end;
 /
+
+
+
