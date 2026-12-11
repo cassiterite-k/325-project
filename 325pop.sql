@@ -196,16 +196,44 @@ prompt inserting into artist_works
 
 prompt inserting into student
 
-	
+insert into student (client_id, art_dcpln, enrolled_len)
+values ('00001', 'Pottery', 2);
+
+insert into student (client_id, art_dcpln, enrolled_len)
+values ('00002', 'Animation', 1);
+
+insert into student (client_id, art_dcpln, enrolled_len)
+values ('00003', 'Sculpture', 3);
+
+insert into student (client_id, art_dcpln, enrolled_len)
+values ('00004', 'Sculpture', 2);
+
 
 prompt inserting into customer
 
-	
+
 	
 prompt inserting into student_class_enrolled
 
-	
-	
+insert into student_class_enrolled (client_id, class_id)
+values ('00001', '00202');
+
+insert into student_class_enrolled (client_id, class_id)
+values ('00002', '00104');
+
+insert into student_class_enrolled (client_id, class_id)
+values ('00002', '00102');
+
+insert into student_class_enrolled (client_id, class_id)
+values ('00003', '00302');
+
+insert into student_class_enrolled (client_id, class_id)
+values ('00004', '00104');
+
+insert into student_class_enrolled (client_id, class_id)
+values ('00004', '00202');
+
+
 prompt inserting into items_purchased 
 
 	
