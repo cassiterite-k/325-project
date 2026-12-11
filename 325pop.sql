@@ -254,7 +254,6 @@ values ('00016', 'compressed charcoal', 6);
 
 	
 
---Need to make items first, then fill out inventory per store
 prompt inserting into inventory
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
@@ -270,38 +269,37 @@ insert into inventory (store_id, item_id, quantity, last_stocked)
 values ('00001', '00004', 50, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '00011', 250, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '00001', 88, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '00003', 130, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '00015', 65, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '00016', 58, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '00008', 8, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '00005', 38, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '00012', 6, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '00013', 19, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '00014', 12, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('', '', 1, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00004', '00007', 23, to_date('2026-01-01', 'YYYY-MM-DD'));
 
-	
 	
 prompt inserting into item_colors
