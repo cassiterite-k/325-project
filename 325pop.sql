@@ -233,16 +233,16 @@ values ('10007', '00302', 1, '12:30-2:45');
 prompt inserting into artist
 
 insert into artist (staff_id, showcase, commisson)
-values ('00002', 'Animated Short Film', 127);
+values ('10002', 'Animated Short Film', 127);
 
 insert into artist (staff_id, showcase, commisson)
-values ('00004', 'Stone Sculpture', 400);
+values ('10004', 'Stone Sculpture', 400);
 
 insert into artist (staff_id, showcase, commisson)
-values ('00006', 'Watercolor Paintings', 0);
+values ('10006', 'Watercolor Paintings', 0);
 
 insert into artist (staff_id, showcase, commisson)
-values ('00008', 'Monochrome Charcoal Art', 65);
+values ('10008', 'Monochrome Charcoal Art', 65);
 
 
 prompt inserting into artist_works
@@ -255,13 +255,13 @@ insert into student (client_id, art_dcpln, enrolled_len)
 values ('20001', 'Pottery', 2);
 
 insert into student (client_id, art_dcpln, enrolled_len)
-values ('20002', 'Animation', 1);
+values ('20005', 'Animation', 1);
 
 insert into student (client_id, art_dcpln, enrolled_len)
 values ('20003', 'Sculpture', 3);
 
 insert into student (client_id, art_dcpln, enrolled_len)
-values ('20004', 'Sculpture', 2);
+values ('20007', 'Sculpture', 2);
 
 
 prompt inserting into customer
