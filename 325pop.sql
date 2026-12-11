@@ -67,11 +67,11 @@ values ('00015', 'Venice', '09:30-17:30');
 prompt inserting into client and staff
 -- Need numbers in the tables!
 begin
-    for id in 1..4 loop
+    for id in 20001..20004 loop
         insert into client (client_id, is_student, is_customer, client_fname, client_lname, acct_bal, client_email, client_phone) 
         values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', DBMS_RANDOM.VALUE(11111, 99999), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     end loop;
-    for id in 1..4 loop
+    for id in 10001..10008 loop
 	insert into staff (staff_id, is_teacher, is_artist, staff_fname, staff_lname, art_dcpln, salary, store_id, staff_email, staff_phone) 
         values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id, 'fm00000'), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     end loop;
@@ -82,47 +82,71 @@ update client
 set client_fname = 'Eveline',
     client_lname = 'Stevens',
     client_email = 'estev@gmail.com'
-where client_id  = '00001';
+where client_id  = '20001';
 update client
 set client_fname = 'Megan',
     client_lname = 'Astoria',
     client_email = 'mast@gmail.com'
-where client_id  = '00002';
+where client_id  = '20002';
 update client
 set client_fname = 'Phil',
     client_lname = 'Sloan',
     client_email = 'psloan@gmail.com'
-where client_id  = '00003';
+where client_id  = '20003';
 update client
 set client_fname = 'Jaimee',
     client_lname = 'Astoria',
     client_email = 'jast@gmail.com'
-where client_id  = '00004';
+where client_id  = '20004';
 
 update staff
 set staff_fname = 'Marge',
     staff_lname = 'Angelia',
     art_dcpln   = 'Sculpture',
     staff_email = 'mangle@gmail.com'
-where staff_id  = '00001';
+where staff_id  = '10001';
 update staff
 set staff_fname = 'Tex',
     staff_lname = 'Karly',
     art_dcpln   = 'Animation',
     staff_email = 'tkarl@gmail.com'
-where staff_id  = '00002';
+where staff_id  = '10002';
 update staff
 set staff_fname = 'Laurie',
     staff_lname = 'Tigre',
     art_dcpln   = 'Pottery',
     staff_email = 'ltig@gmail.com'
-where staff_id  = '00003';
+where staff_id  = '10003';
 update staff
 set staff_fname = 'Berry',
     staff_lname = 'Caelie',
     art_dcpln   = 'Sculpture',
     staff_email = 'bcael@gmail.com'
-where staff_id  = '00004';
+where staff_id  = '10004';
+update staff
+set staff_fname = 'Terrence',
+    staff_lname = 'Knowles',
+    art_dcpln   = 'Pottery',
+    staff_email = 'tknowl@gmail.com'
+where staff_id  = '10005';
+update staff
+set staff_fname = 'Yanny',
+    staff_lname = 'Laurels',
+    art_dcpln   = 'Painting',
+    staff_email = 'yl1@aol.com'
+where staff_id  = '10006';
+update staff
+set staff_fname = 'Todd',
+    staff_lname = 'Stevens',
+    art_dcpln   = 'Mound Making',
+    staff_email = 'wwc@aol.com'
+where staff_id  = '10007';
+update staff
+set staff_fname = 'Robert',
+    staff_lname = 'Caine',
+    art_dcpln   = 'Animation',
+    staff_email = 'rscaine@gmail.com'
+where staff_id  = '10008';
 
 prompt inserting into class
 
