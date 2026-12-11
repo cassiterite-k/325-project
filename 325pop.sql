@@ -271,7 +271,27 @@ values ('00004', '00202');
 
 prompt inserting into items_purchased 
 
-	
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20002', '90001', to_date('2026-11-10', 'YYYY-MM-DD'));
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20002', '90002', to_date('2026-11-10', 'YYYY-MM-DD'));
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20002', '90002', to_date('2026-12-06', 'YYYY-MM-DD'));
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20002', '90004', to_date('2026-12-07', 'YYYY-MM-DD'));
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20004', '90005', to_date('2026-11-18', 'YYYY-MM-DD'));
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20004', '90009', to_date('2026-11-18', 'YYYY-MM-DD'));
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20004', '90013', to_date('2026-11-18', 'YYYY-MM-DD'));
+
 	
 prompt inserting into store_classes_offered 
 	
@@ -291,151 +311,151 @@ values ('00004', '00202', '00001', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
 prompt inserting into item
 
 insert into item (item_id, item_name, item_cost)
-values ('00001', 'sketchbook', 10);
+values ('90001', 'sketchbook', 10);
 
 insert into item (item_id, item_name, item_cost)
-values ('00002', 'pencil', 0.5);
+values ('90002', 'pencil', 0.5);
 
 insert into item (item_id, item_name, item_cost)
-values ('00003', 'pen', 1);
+values ('90003', 'pen', 1);
 
 insert into item (item_id, item_name, item_cost)
-values ('00004', 'eraser', 1);
+values ('90004', 'eraser', 1);
 
 insert into item (item_id, item_name, item_cost)
-values ('00005', 'watercolor paint', 4);
+values ('90005', 'watercolor paint', 4);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00006', 'acrylic paint', 5);
+values ('90006', 'acrylic paint', 5);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00007', 'clay', 8);
+values ('90007', 'clay', 8);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00008', 'carving knife', 6);
+values ('90008', 'carving knife', 6);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00009', 'small paintbrush', 3);
+values ('90009', 'small paintbrush', 3);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00010', 'large paintbrush', 4);
+values ('90010', 'large paintbrush', 4);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00011', 'colored pencil', 0.6);
+values ('90011', 'colored pencil', 0.6);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00012', 'easel', 20);
+values ('90012', 'easel', 20);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00013', 'small canvas', 10);
+values ('90013', 'small canvas', 10);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00014', 'large canvas', 16);
+values ('90014', 'large canvas', 16);
 	
 insert into item (item_id, item_name, item_cost)
-values ('00015', 'vine charcoal', 4);
+values ('90015', 'vine charcoal', 4);
 
 insert into item (item_id, item_name, item_cost)
-values ('00016', 'compressed charcoal', 6);
+values ('90016', 'compressed charcoal', 6);
 
 	
 
 prompt inserting into inventory
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00001', '00001', 25, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00001', '90001', 25, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00001', '00002', 200, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00001', '90002', 200, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00001', '00003', 100, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00001', '90003', 100, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00001', '00004', 50, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00001', '90004', 50, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00002', '00011', 250, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '90011', 250, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00002', '00001', 88, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '90001', 88, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00002', '00003', 130, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '90003', 130, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00002', '00015', 65, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '90015', 65, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00002', '00016', 58, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00002', '90016', 58, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00003', '00008', 8, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '90008', 8, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00003', '00005', 38, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '90005', 38, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00003', '00012', 6, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '90012', 6, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00003', '00013', 19, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '90013', 19, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00003', '00014', 12, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00003', '90014', 12, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 insert into inventory (store_id, item_id, quantity, last_stocked)
-values ('00004', '00007', 23, to_date('2026-01-01', 'YYYY-MM-DD'));
+values ('00004', '90007', 23, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 	
 prompt inserting into item_colors
 
 insert into item_colors (item_id, item_color)
-values ('00005','red');
+values ('90005','red');
 
 insert into item_colors (item_id, item_color)
-values ('00005','blue');
+values ('90005','blue');
 
 insert into item_colors (item_id, item_color)
-values ('00005','yellow');
+values ('90005','yellow');
 
 insert into item_colors (item_id, item_color)
-values ('00005','green');
+values ('90005','green');
 
 insert into item_colors (item_id, item_color)
-values ('00005','grey');
+values ('90005','grey');
 
 insert into item_colors (item_id, item_color)
-values ('00006','red');
+values ('90006','red');
 
 insert into item_colors (item_id, item_color)
-values ('00006','blue');
+values ('90006','blue');
 
 insert into item_colors (item_id, item_color)
-values ('00006','yellow');
+values ('90006','yellow');
 
 insert into item_colors (item_id, item_color)
-values ('00006','white');
+values ('90006','white');
 
 insert into item_colors (item_id, item_color)
-values ('00006','black');
+values ('90006','black');
 
 insert into item_colors (item_id, item_color)
-values ('00011','red');
+values ('90011','red');
 
 insert into item_colors (item_id, item_color)
-values ('00011','blue');
+values ('90011','blue');
 
 insert into item_colors (item_id, item_color)
-values ('00011','yellow');
+values ('90011','yellow');
 
 insert into item_colors (item_id, item_color)
-values ('00011','green');
+values ('90011','green');
 
 insert into item_colors (item_id, item_color)
-values ('00011','orange');
+values ('90011','orange');
 
 insert into item_colors (item_id, item_color)
-values ('00011','purple');
+values ('90011','purple');
 
 
