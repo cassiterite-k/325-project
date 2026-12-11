@@ -359,16 +359,16 @@ insert into item (item_id, item_name, item_cost)
 values ('90016', 'compressed charcoal', 6);
 
 insert into item (item_id, item_name, item_cost)
-values ('00017', 'Film reel', 12);
+values ('90017', 'Film reel', 12);
 
 insert into item (item_id, item_name, item_cost)
-values ('00018', 'Sculpted piece', 10);
+values ('90018', 'Sculpted piece', 10);
 
 insert into item (item_id, item_name, item_cost)
-values ('00019', 'Painting', 4);
+values ('90019', 'Painting', 4);
 
 insert into item (item_id, item_name, item_cost)
-values ('00020', 'Charcoal portrait', 5);
+values ('90020', 'Charcoal portrait', 5);
 
 
 prompt inserting into items_purchased 
@@ -380,10 +380,10 @@ insert into items_purchased (client_id, item_id, purchase_date)
 values ('20002', '90002', to_date('2026-11-10', 'YYYY-MM-DD'));
 
 insert into items_purchased (client_id, item_id, purchase_date)
-values ('20002', '90002', to_date('2026-12-06', 'YYYY-MM-DD'));
+values ('20006', '90002', to_date('2026-12-06', 'YYYY-MM-DD'));
 
 insert into items_purchased (client_id, item_id, purchase_date)
-values ('20002', '90004', to_date('2026-12-07', 'YYYY-MM-DD'));
+values ('20008', '90004', to_date('2026-12-07', 'YYYY-MM-DD'));
 
 insert into items_purchased (client_id, item_id, purchase_date)
 values ('20004', '90005', to_date('2026-11-18', 'YYYY-MM-DD'));
@@ -398,17 +398,17 @@ values ('20004', '90013', to_date('2026-11-18', 'YYYY-MM-DD'));
 prompt inserting into artist_works
 
 insert into artist_works (staff_id, item_id)
-values ('10002', '00017');
+values ('10002', '90017');
 insert into artist_works (staff_id, item_id)
-values ('10004', '00018');
+values ('10004', '90018');
 insert into artist_works (staff_id, item_id)
-values ('10006', '00019');
+values ('10006', '90019');
 insert into artist_works (staff_id, item_id)
-values ('10008', '00020');
+values ('10008', '90020');
 insert into artist_works (staff_id, item_id)
-values ('10002', '00020');
+values ('10002', '90020');
 insert into artist_works (staff_id, item_id)
-values ('10006', '00020');
+values ('10006', '90020');
 
 	
 prompt inserting into inventory
