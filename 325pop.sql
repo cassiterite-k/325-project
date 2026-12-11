@@ -173,8 +173,19 @@ values ('00302','Stone Sculpture', 150);
 
 prompt inserting into teacher
 
+insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
+values ('00001', '00202', 0, '10:00-1:00');
 
-	
+insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
+values ('00002', '00104', 0, '08:00-11:30');
+
+insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
+values ('00003', '00102', 0, '10:00-12:00');
+
+insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
+values ('00004', '00302', 1, '12:30-2:45');
+
+
 prompt inserting into artist
 
 	
@@ -200,6 +211,18 @@ prompt inserting into items_purchased
 	
 	
 prompt inserting into store_classes_offered 
+	
+insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
+values ('00001', '00302', '00004', to_date('2027-01-14', 'YYYY-MM-DD'), 3)
+
+insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
+values ('00002', '00102', '00003', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
+
+insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
+values ('00003', '00104', '00002', to_date('2027-01-14', 'YYYY-MM-DD'), 1)
+
+insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
+values ('00004', '00202', '00001', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
 
 	
 prompt inserting into item
