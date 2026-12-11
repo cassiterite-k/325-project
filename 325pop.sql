@@ -274,19 +274,19 @@ insert into student_class_enrolled (client_id, class_id)
 values ('20001', '00202');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('20002', '00104');
+values ('20005', '00104');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('20002', '00102');
+values ('20005', '00102');
 
 insert into student_class_enrolled (client_id, class_id)
 values ('20003', '00302');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('20004', '00104');
+values ('20007', '00104');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('20004', '00202');
+values ('20007', '00202');
 
 
 prompt inserting into items_purchased 
