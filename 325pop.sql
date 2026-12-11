@@ -73,7 +73,7 @@ begin
     end loop;
     for id in 10001..10008 loop
 	insert into staff (staff_id, is_teacher, is_artist, staff_fname, staff_lname, art_dcpln, salary, store_id, staff_email, staff_phone) 
-        values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id, 'fm00000'), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
+        values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', 'a', DBMS_RANDOM.VALUE(30000, 60000), to_char(id - 10000, 'fm00000'), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     end loop;
 end;
 /
@@ -218,7 +218,7 @@ values ('00302','Stone Sculpture', 150);
 prompt inserting into teacher
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
-values ('10001', '00202', 0, '10:00-1:00');
+values ('10001', '00202', 0, '10:00-13:00');
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
 values ('10005', '00104', 0, '08:00-11:30');
@@ -227,27 +227,25 @@ insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
 values ('10003', '00102', 0, '10:00-12:00');
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
-values ('10007', '00302', 1, '12:30-2:45');
+values ('10007', '00302', 1, '12:30-14:45');
 
 
 prompt inserting into artist
 
-insert into artist (staff_id, showcase, commisson)
+insert into artist (staff_id, showcase, commission)
 values ('10002', 'Animated Short Film', 127);
 
-insert into artist (staff_id, showcase, commisson)
+insert into artist (staff_id, showcase, commission)
 values ('10004', 'Stone Sculpture', 400);
 
-insert into artist (staff_id, showcase, commisson)
+insert into artist (staff_id, showcase, commission)
 values ('10006', 'Watercolor Paintings', 0);
 
-insert into artist (staff_id, showcase, commisson)
+insert into artist (staff_id, showcase, commission)
 values ('10008', 'Monochrome Charcoal Art', 65);
 
 
-prompt inserting into artist_works
 
-	
 
 prompt inserting into student
 
@@ -266,7 +264,14 @@ values ('20007', 'Sculpture', 2);
 
 prompt inserting into customer
 
-
+insert into customer (client_id, membership)
+values ('20002','Gold Member');
+insert into customer (client_id, membership)
+values ('20004','C-Card Member');
+insert into customer (client_id, membership)
+values ('20006','Lumberjack 5-Day');
+insert into customer (client_id, membership)
+values ('20008','');	
 	
 prompt inserting into student_class_enrolled
 
@@ -289,23 +294,19 @@ insert into student_class_enrolled (client_id, class_id)
 values ('20007', '00202');
 
 
-prompt inserting into items_purchased 
-
-	
-	
 prompt inserting into store_classes_offered 
 	
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00001', '00302', '10007', to_date('2027-01-14', 'YYYY-MM-DD'), 3)
+values ('00001', '00302', '10007', to_date('2027-01-14', 'YYYY-MM-DD'), 3);
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00002', '00102', '10003', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
+values ('00002', '00102', '10003', to_date('2027-01-14', 'YYYY-MM-DD'), 2);
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00003', '00104', '10005', to_date('2027-01-14', 'YYYY-MM-DD'), 1)
+values ('00003', '00104', '10005', to_date('2027-01-14', 'YYYY-MM-DD'), 1);
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00004', '00202', '10001', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
+values ('00004', '00202', '10001', to_date('2027-01-14', 'YYYY-MM-DD'), 2);
 
 	
 prompt inserting into item
@@ -358,8 +359,57 @@ values ('00015', 'vine charcoal', 4);
 insert into item (item_id, item_name, item_cost)
 values ('00016', 'compressed charcoal', 6);
 
+insert into item (item_id, item_name, item_cost)
+values ('00017', 'Film reel', 12);
+
+insert into item (item_id, item_name, item_cost)
+values ('00018', 'Sculpted piece', 10);
+
+insert into item (item_id, item_name, item_cost)
+values ('00019', 'Painting', 4);
+
+insert into item (item_id, item_name, item_cost)
+values ('00020', 'Charcoal portrait', 5);
+
+
+prompt inserting into items_purchased 
+
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20002', '00002', '12JAN26');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20002', '00016', '13JAN26');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20004', '00003', '09JUN24');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20004', '00004', '09JUN24');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20006', '00004', '16MAY25');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20006', '00005', '16MAY25');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20008', '00006', '28FEB19');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20008', '00007', '28FEB19');
+insert into items_purchased (client_id, item_id, purchase_date)
+values ('20004', '00001', '09JUN24');
 	
 
+prompt inserting into artist_works
+
+insert into artist_works (staff_id, item_id)
+values ('10002', '00017');
+insert into artist_works (staff_id, item_id)
+values ('10004', '00018');
+insert into artist_works (staff_id, item_id)
+values ('10006', '00019');
+insert into artist_works (staff_id, item_id)
+values ('10008', '00020');
+insert into artist_works (staff_id, item_id)
+values ('10002', '00020');
+insert into artist_works (staff_id, item_id)
+values ('10006', '00020');
+
+	
 prompt inserting into inventory
 
 insert into inventory (store_id, item_id, quantity, last_stocked)

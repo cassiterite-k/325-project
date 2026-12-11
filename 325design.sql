@@ -27,7 +27,7 @@ drop table class                  cascade constraints;
 --  Connected to classes through store_classes_offered
 --  Connected to items through an inventory
 create table store (
-    store_id    char(5) not null check (store_id like('0____')),
+    store_id    char(5)      not null check (store_id like('0____')),
     location    varchar2(20) not null ,
     store_hrs   varchar2(11) not null check (regexp_like(store_hrs, '[0-9]{2}:[0-9]{2}-[0-9]{2}:[0-9]{2}')) ,
     primary key (store_id)
@@ -56,7 +56,7 @@ create table staff (
 --  Multiple classes can be taught in multiple places (store_classes_offered).
 create table class (
     class_id     char(5)               ,
-    class_name   varchar2(20) not null ,
+    class_name   varchar2(40) not null ,
     class_cost   number       not null ,
     primary key (class_id)             
 );
