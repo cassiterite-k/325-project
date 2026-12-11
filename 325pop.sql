@@ -303,3 +303,53 @@ values ('00004', '00007', 23, to_date('2026-01-01', 'YYYY-MM-DD'));
 
 	
 prompt inserting into item_colors
+
+insert into item_colors (item_id, item_color)
+values ('00005','red');
+
+insert into item_colors (item_id, item_color)
+values ('00005','blue');
+
+insert into item_colors (item_id, item_color)
+values ('00005','yellow');
+
+insert into item_colors (item_id, item_color)
+values ('00005','green');
+
+insert into item_colors (item_id, item_color)
+values ('00005','grey');
+
+insert into item_colors (item_id, item_color)
+values ('00006','red');
+
+insert into item_colors (item_id, item_color)
+values ('00006','blue');
+
+insert into item_colors (item_id, item_color)
+values ('00006','yellow');
+
+insert into item_colors (item_id, item_color)
+values ('00006','white');
+
+insert into item_colors (item_id, item_color)
+values ('00006','black');
+
+insert into item_colors (item_id, item_color)
+values ('00011','red');
+
+insert into item_colors (item_id, item_color)
+values ('00011','blue');
+
+insert into item_colors (item_id, item_color)
+values ('00011','yellow');
+
+insert into item_colors (item_id, item_color)
+values ('00011','green');
+
+insert into item_colors (item_id, item_color)
+values ('00011','orange');
+
+insert into item_colors (item_id, item_color)
+values ('00011','purple');
+
+
