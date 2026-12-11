@@ -27,7 +27,7 @@ drop table class                  cascade constraints;
 --  Connected to classes through store_classes_offered
 --  Connected to items through an inventory
 create table store (
-    store_id    char(5) not null ,
+    store_id    char(5) not null check (store_id like('0____')),
     location    varchar2(20) not null ,
     store_hrs   varchar2(11) not null check (regexp_like(store_hrs, '[0-9]{2}:[0-9]{2}-[0-9]{2}:[0-9]{2}')) ,
     primary key (store_id)
@@ -36,7 +36,7 @@ create table store (
 -- Staff: Holds information about staff members
 --  Can be a teacher or an artist, inclusive.
 create table staff (
-    staff_id    char(5)               ,
+    staff_id    char(5) check (staff_id like('1____')),
     is_teacher  number(1,0)           ,
     is_artist   number(1,0)           ,
     staff_fname varchar2(10) not null ,
@@ -89,7 +89,7 @@ create table artist (
 -- Client: Info about clients.
 --  Can be student or customer, inclusive.
 create table client (
-    client_id    char(5)      ,
+    client_id    char(5) check (client_id like('2____')),
     is_student   number(1,0)  ,
     is_customer  number(1,0)  ,
     client_fname char(10)     ,
