@@ -67,7 +67,7 @@ values ('00015', 'Venice', '09:30-17:30');
 prompt inserting into client and staff
 -- Need numbers in the tables!
 begin
-    for id in 20001..20004 loop
+    for id in 20001..20008 loop
         insert into client (client_id, is_student, is_customer, client_fname, client_lname, acct_bal, client_email, client_phone) 
         values (to_char(id, 'fm00000'), mod(id, 2), mod(id + 1, 2), 'a', 'a', DBMS_RANDOM.VALUE(11111, 99999), 'a', to_char(DBMS_RANDOM.VALUE(1111111111, 9999999999), 'fm0000000000'));
     end loop;
@@ -78,6 +78,26 @@ begin
 end;
 /
 
+update client
+set client_fname = 'James',
+    client_lname = 'Sloan',
+    client_email = 'jslo@gmail.com'
+where client_id  = '20005';
+update client
+set client_fname = 'Simnee',
+    client_lname = 'Kirchen',
+    client_email = 'skirch@aol.com'
+where client_id  = '20006';
+update client
+set client_fname = 'Benny',
+    client_lname = 'Lang',
+    client_email = 'blang@gmail.com'
+where client_id  = '20007';
+update client
+set client_fname = 'Terrence',
+    client_lname = 'Howard',
+    client_email = 'thow@proton.me'
+where client_id  = '20008';
 update client
 set client_fname = 'Eveline',
     client_lname = 'Stevens',
@@ -198,16 +218,16 @@ values ('00302','Stone Sculpture', 150);
 prompt inserting into teacher
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
-values ('00001', '00202', 0, '10:00-1:00');
+values ('10001', '00202', 0, '10:00-1:00');
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
-values ('00002', '00104', 0, '08:00-11:30');
+values ('10005', '00104', 0, '08:00-11:30');
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
-values ('00003', '00102', 0, '10:00-12:00');
+values ('10003', '00102', 0, '10:00-12:00');
 
 insert into teacher (staff_id, class_id, crim_rec, offc_hrs)
-values ('00004', '00302', 1, '12:30-2:45');
+values ('10007', '00302', 1, '12:30-2:45');
 
 
 prompt inserting into artist
@@ -221,16 +241,16 @@ prompt inserting into artist_works
 prompt inserting into student
 
 insert into student (client_id, art_dcpln, enrolled_len)
-values ('00001', 'Pottery', 2);
+values ('20001', 'Pottery', 2);
 
 insert into student (client_id, art_dcpln, enrolled_len)
-values ('00002', 'Animation', 1);
+values ('20002', 'Animation', 1);
 
 insert into student (client_id, art_dcpln, enrolled_len)
-values ('00003', 'Sculpture', 3);
+values ('20003', 'Sculpture', 3);
 
 insert into student (client_id, art_dcpln, enrolled_len)
-values ('00004', 'Sculpture', 2);
+values ('20004', 'Sculpture', 2);
 
 
 prompt inserting into customer
@@ -240,22 +260,22 @@ prompt inserting into customer
 prompt inserting into student_class_enrolled
 
 insert into student_class_enrolled (client_id, class_id)
-values ('00001', '00202');
+values ('20001', '00202');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('00002', '00104');
+values ('20002', '00104');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('00002', '00102');
+values ('20002', '00102');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('00003', '00302');
+values ('20003', '00302');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('00004', '00104');
+values ('20004', '00104');
 
 insert into student_class_enrolled (client_id, class_id)
-values ('00004', '00202');
+values ('20004', '00202');
 
 
 prompt inserting into items_purchased 
@@ -265,16 +285,16 @@ prompt inserting into items_purchased
 prompt inserting into store_classes_offered 
 	
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00001', '00302', '00004', to_date('2027-01-14', 'YYYY-MM-DD'), 3)
+values ('00001', '00302', '10007', to_date('2027-01-14', 'YYYY-MM-DD'), 3)
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00002', '00102', '00003', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
+values ('00002', '00102', '10003', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00003', '00104', '00002', to_date('2027-01-14', 'YYYY-MM-DD'), 1)
+values ('00003', '00104', '10005', to_date('2027-01-14', 'YYYY-MM-DD'), 1)
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00004', '00202', '00001', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
+values ('00004', '00202', '10001', to_date('2027-01-14', 'YYYY-MM-DD'), 2)
 
 	
 prompt inserting into item
