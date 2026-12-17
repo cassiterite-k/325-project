@@ -1,3 +1,8 @@
+-- Cass Krosby, Drew Xavier, Maya Everakes
+-- CS 325 Fall 2026
+-- Last Modified: 12-17-2026
+
+
 set termout off
 @325design
 @325pop
