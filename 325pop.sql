@@ -171,49 +171,49 @@ where staff_id  = '10008';
 prompt inserting into class
 
 insert into class (class_id, class_name, class_cost)
-values ('00101','Intro to Drawing', 40);
+values ('30101','Intro to Drawing', 40);
 
 insert into class (class_id, class_name, class_cost)
-values ('00102','Intro to Pottery', 100);
+values ('30102','Intro to Pottery', 100);
 
 insert into class (class_id, class_name, class_cost)
-values ('00103','Intro to Painting', 80);
+values ('30103','Intro to Painting', 80);
 
 insert into class (class_id, class_name, class_cost)
-values ('00104','Intro to Animation', 60);
+values ('30104','Intro to Animation', 60);
 
 insert into class (class_id, class_name, class_cost)
-values ('00105','Color Theory', 50);
+values ('30105','Color Theory', 50);
 
 insert into class (class_id, class_name, class_cost)
-values ('00202','Advanced Sculpture', 110);
+values ('30202','Advanced Sculpture', 110);
 
 insert into class (class_id, class_name, class_cost)
-values ('00201','Charcoal Drawing', 75);
+values ('30201','Charcoal Drawing', 75);
 
 insert into class (class_id, class_name, class_cost)
-values ('00203','Acrylic Painting', 80);
+values ('30203','Acrylic Painting', 80);
 
 insert into class (class_id, class_name, class_cost)
-values ('00213','Watercolor Painting', 70);
+values ('30213','Watercolor Painting', 70);
 
 insert into class (class_id, class_name, class_cost)
-values ('00106','Shape and Space', 50);
+values ('30106','Shape and Space', 50);
 
 insert into class (class_id, class_name, class_cost)
-values ('00204','Intermediate Animation', 65);
+values ('30204','Intermediate Animation', 65);
 
 insert into class (class_id, class_name, class_cost)
-values ('00214','Advanced Animation', 70);
+values ('30214','Advanced Animation', 70);
 
 insert into class (class_id, class_name, class_cost)
-values ('00107','Collage and Scrapbooking', 50);
+values ('30107','Collage and Scrapbooking', 50);
 
 insert into class (class_id, class_name, class_cost)
-values ('00108','Woodcarving', 90);
+values ('30108','Woodcarving', 90);
 
 insert into class (class_id, class_name, class_cost)
-values ('00302','Stone Sculpture', 150);
+values ('30302','Stone Sculpture', 150);
 
 prompt inserting into teacher
 
@@ -296,16 +296,16 @@ values ('20007', '00202');
 prompt inserting into store_classes_offered 
 	
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00001', '00302', '10007', to_date('2027-01-14', 'YYYY-MM-DD'), 3);
+values ('00001', '30302', '10007', to_date('2027-01-14', 'YYYY-MM-DD'), 3);
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00002', '00102', '10003', to_date('2027-01-14', 'YYYY-MM-DD'), 2);
+values ('00002', '30102', '10003', to_date('2027-01-14', 'YYYY-MM-DD'), 2);
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00003', '00104', '10005', to_date('2027-01-14', 'YYYY-MM-DD'), 1);
+values ('00003', '30104', '10005', to_date('2027-01-14', 'YYYY-MM-DD'), 1);
 
 insert into store_classes_offered (store_id, class_id, teacher, class_date, class_length)
-values ('00004', '00202', '10001', to_date('2027-01-14', 'YYYY-MM-DD'), 2);
+values ('00004', '30202', '10001', to_date('2027-01-14', 'YYYY-MM-DD'), 2);
 
 	
 prompt inserting into item
