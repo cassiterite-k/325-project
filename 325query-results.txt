@@ -1,0 +1,511 @@
+Query 1: Show which items each client has purchased.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Client Name            Item Name                                                                                        
+---------------------- ----------------------                                                                           
+Jaimee     Astoria     small canvas                                                                                     
+                       small paintbrush                                                                                 
+                       watercolor paint                                                                                 
+                                                                                                                        
+Megan      Astoria     pencil                                                                                           
+                       sketchbook                                                                                       
+                                                                                                                        
+Simnee     Kirchen     pencil                                                                                           
+                                                                                                                        
+Terrence   Howard      eraser                                                                                           
+                                                                                                                        
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+7 rows selected.
+
+Query 2: Show which teacher teaches each student, based on the classes the student is enrolled in.
+
+no rows selected
+
+
+Query 3: Show the number of distinct items, total units, and total stock value held at each store that has more than 50 units on hand.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Store           Distinct Items Total Units Stock Value                                                                  
+--------------- -------------- ----------- -----------                                                                  
+San Francisco                5         591        1768                                                                  
+New York                     5          83         702                                                                  
+Arcata                       4         375         500                                                                  
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 4: Show how many students are enrolled in each class, including classes that have no students.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Class Name                      Cost Students Enrolled                                                                  
+------------------------- ---------- -----------------                                                                  
+Acrylic Painting                  80                 0                                                                  
+Advanced Animation                70                 0                                                                  
+Advanced Sculpture               110                 0                                                                  
+Charcoal Drawing                  75                 0                                                                  
+Collage and Scrapbooking          50                 0                                                                  
+Color Theory                      50                 0                                                                  
+Intermediate Animation            65                 0                                                                  
+Intro to Animation                60                 0                                                                  
+Intro to Drawing                  40                 0                                                                  
+Intro to Painting                 80                 0                                                                  
+Intro to Pottery                 100                 0                                                                  
+Shape and Space                   50                 0                                                                  
+Stone Sculpture                  150                 0                                                                  
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+Fri Dec 18                                                                                                     page    2
+                                               RIP. Art Studio and Store
+
+Class Name                      Cost Students Enrolled                                                                  
+------------------------- ---------- -----------------                                                                  
+Watercolor Painting               70                 0                                                                  
+Woodcarving                       90                 0                                                                  
+
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+15 rows selected.
+
+
+Query 5: Show unsold items that either cost more than 5 or are not stocked at any store.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Item  Item Name                    Cost                                                                                 
+----- ---------------------- ----------                                                                                 
+90012 easel                          20                                                                                 
+90014 large canvas                   16                                                                                 
+90017 Film reel                      12                                                                                 
+90018 Sculpted piece                 10                                                                                 
+90007 clay                            8                                                                                 
+90016 compressed charcoal             6                                                                                 
+90008 carving knife                   6                                                                                 
+90020 Charcoal portrait               5                                                                                 
+90006 acrylic paint                   5                                                                                 
+90019 Painting                        4                                                                                 
+90010 large paintbrush                4                                                                                 
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+11 rows selected.
+
+
+Query 6: Show non-animation classes that cost more than the average class price but no more than 120.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Class Name                      Cost                                                                                    
+------------------------- ----------                                                                                    
+Advanced Sculpture               110                                                                                    
+Intro to Pottery                 100                                                                                    
+Woodcarving                       90                                                                                    
+Intro to Painting                 80                                                                                    
+Acrylic Painting                  80                                                                                    
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 7: Show how many items each commissioned artist has worked on.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Artist               Showcase                  Commission Items Made                                                    
+-------------------- ------------------------- ---------- ----------                                                    
+Tex Karly            Animated Short Film              127          2                                                    
+Berry Caelie         Stone Sculpture                  400          1                                                    
+Robert Caine         Monochrome Charcoal Art           65          1                                                    
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 8: Show each customers membership, number of items bought, and total spent since November 1, 2026.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Client Name            Membership         Items Bought Total Spent                                                      
+---------------------- ------------------ ------------ -----------                                                      
+Jaimee Astoria         C-Card Member                 3          17                                                      
+                                                                                                                        
+                                                                                                                        
+Megan Astoria          Gold Member                   2        10.5                                                      
+                                                                                                                        
+                                                                                                                        
+Terrence Howard        None                          1           1                                                      
+Simnee Kirchen         Lumberjack 5-Day              1          .5                                                      
+                                                                                                                        
+                                                                                                                        
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 9: Show upcoming classes with their store, teacher, date, length, and cost, limited to expensive or long classes.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Store           Class Name                Teacher              Date           Hours       Cost                          
+--------------- ------------------------- -------------------- --------- ---------- ----------                          
+Arcata          Stone Sculpture           Todd Stevens         14-JAN-27          3        150                          
+Houston         Advanced Sculpture        Marge Angelia        14-JAN-27          2        110                          
+San Francisco   Intro to Pottery          Laurie Tigre         14-JAN-27          2        100                          
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 10: Show the students who are enrolled in more than one class and their art discipline.
+
+no rows selected
+
+
+Query 11: Show low-stock, inexpensive items that have not been restocked since mid 2026, with the store that holds them.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Store           Item Name                Quantity Last Stoc                                                             
+--------------- ---------------------- ---------- ---------                                                             
+New York        carving knife                   8 01-JAN-26                                                             
+New York        small canvas                   19 01-JAN-26                                                             
+Houston         clay                           23 01-JAN-26                                                             
+Arcata          sketchbook                     25 01-JAN-26                                                             
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 12: Show artists who earn more than the average staff salary and either have a high commission or showcase paintings.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Artist               Store               Salary Showcase                                                                
+-------------------- --------------- ---------- -------------------------                                               
+Berry Caelie         Houston            42377.7 Stone Sculpture                                                         
+
+
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 13: Show the most expensive item that has been sold and who bought it.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Item Name                    Cost Client Name            Purchased                                                      
+---------------------- ---------- ---------------------- ---------                                                      
+sketchbook                     10 Megan Astoria          10-NOV-26                                                      
+small canvas                   10 Jaimee Astoria         18-NOV-26                                                      
+
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 14: Show the items that come in more than three colors and how many colors each has.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Item Name                    Cost Colors Available                                                                      
+---------------------- ---------- ----------------                                                                      
+colored pencil                 .6                6                                                                      
+acrylic paint                   5                5                                                                      
+watercolor paint                4                5                                                                      
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 15: Show the number of teaching or art staff, and their salary range and average, for each art discipline.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Discipline           Staff Avg Salary     Lowest    Highest                                                             
+--------------- ---------- ---------- ---------- ----------                                                             
+Sculpture                2   48525.11 42377.6969 54672.5283                                                             
+Mound Making             1   42496.91 42496.9051 42496.9051                                                             
+Pottery                  2   39544.57 34019.0305 45070.1077                                                             
+Painting                 1   38241.69 38241.6913 38241.6913                                                             
+Animation                2   33012.71 32341.7097  33683.712                                                             
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 16: Show students whose account balance is higher than the average balance of all clients.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Client Name            Discipline      Account Balance                                                                  
+---------------------- --------------- ---------------                                                                  
+James Sloan            Animation              64820.37                                                                  
+Phil Sloan             Sculpture              50782.73                                                                  
+
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 17: Show teachers with a clean record, the class they teach, and their store, limited to pricey classes or pottery teachers.
+
+no rows selected
+
+
+Query 18: Show how many students each teacher has and the total tuition their class brings in.
+
+no rows selected
+
+
+Query 19: Show stores that open at 9 or 10 in the morning and do not offer any classes.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Store Store           Hours                                                                                             
+----- --------------- -----------                                                                                       
+00007 Brooklyn        10:00-20:00                                                                                       
+00010 Chengdu         09:30-18:30                                                                                       
+00009 Lagos           09:30-18:30                                                                                       
+00006 Los Angeles     09:00-18:00                                                                                       
+00011 Mumbai          10:00-18:30                                                                                       
+00014 Paris           09:00-18:00                                                                                       
+00015 Venice          09:30-17:30                                                                                       
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+7 rows selected.
+
+
+Query 20: Show items that are stocked at more than one store, with the number of stores and total units across them.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Item Name              Stores Stocking Total Units                                                                      
+---------------------- --------------- -----------                                                                      
+pen                                  2         230                                                                      
+sketchbook                           2         113                                                                      
+
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 21: Show members who bought an item available in several colors since November 1, 2026.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Client Name            Membership         Item Name              Purchased                                              
+---------------------- ------------------ ---------------------- ---------                                              
+Jaimee Astoria         C-Card Member      watercolor paint       18-NOV-26                                              
+                                                                                                                        
+                                                                                                                        
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 22: Show the number of teachers and artists, total payroll, and average salary at each store.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Store                Staff Total Payroll Avg Salary                                                                     
+--------------- ---------- ------------- ----------                                                                     
+Arcata                   1    54672.5283   54672.53                                                                     
+Chicago                  1    45070.1077   45070.11                                                                     
+Brooklyn                 1    42496.9051   42496.91                                                                     
+Houston                  1    42377.6969    42377.7                                                                     
+Los Angeles              1    38241.6913   38241.69                                                                     
+New York                 1    34019.0305   34019.03                                                                     
+Guangzhou                1     33683.712   33683.71                                                                     
+San Francisco            1    32341.7097   32341.71                                                                     
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+8 rows selected.
+
+
+Query 23: Show the artist who earns the highest commission, with their showcase and store.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Artist               Showcase                  Commission Store                                                         
+-------------------- ------------------------- ---------- ---------------                                               
+Berry Caelie         Stone Sculpture                  400 Houston                                                       
+
+
+
+
+
+
+
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+
+Query 24: Show students who share an art discipline with a staff member, along with that staff member and their store.
+
+Fri Dec 18                                                                                                     page    1
+                                               RIP. Art Studio and Store
+
+Client Name            Discipline      Staff Member          Store                                                      
+---------------------- --------------- --------------------- ---------------                                            
+James Sloan            Animation       Robert Caine          Guangzhou                                                  
+James Sloan            Animation       Tex Karly             San Francisco                                              
+Eveline Stevens        Pottery         Laurie Tigre          New York                                                   
+Eveline Stevens        Pottery         Terrence Knowles      Chicago                                                    
+Benny Lang             Sculpture       Berry Caelie          Houston                                                    
+Benny Lang             Sculpture       Marge Angelia         Arcata                                                     
+Phil Sloan             Sculpture       Berry Caelie          Houston                                                    
+Phil Sloan             Sculpture       Marge Angelia         Arcata                                                     
+
+
+
+
+
+                                        Cass Krosby, Drew Xavier, Maya Everakes
+
+8 rows selected.
+
+Cleaning up...

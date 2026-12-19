@@ -1,0 +1,392 @@
+325 Project (Group 12) - Real Intentional Practical Art Studio and Store
+Drew Xavier, Cass Krosby, Maya Everakes
+Contents Directory
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ITEM_ID                                   NOT NULL CHAR(5)
+ ITEM_COLOR                                NOT NULL VARCHAR2(10)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ITEM_ID                                   NOT NULL CHAR(5)
+ ITEM_NAME                                          VARCHAR2(20)
+ ITEM_COST                                          NUMBER
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STORE_ID                                  NOT NULL CHAR(5)
+ ITEM_ID                                   NOT NULL CHAR(5)
+ QUANTITY                                           NUMBER
+ LAST_STOCKED                                       DATE
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STORE_ID                                  NOT NULL CHAR(5)
+ CLASS_ID                                  NOT NULL CHAR(5)
+ TEACHER                                   NOT NULL CHAR(5)
+ CLASS_DATE                                NOT NULL DATE
+ CLASS_LENGTH                              NOT NULL NUMBER
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STORE_ID                                  NOT NULL CHAR(5)
+ LOCATION                                  NOT NULL VARCHAR2(20)
+ STORE_HRS                                 NOT NULL VARCHAR2(11)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CLIENT_ID                                 NOT NULL CHAR(5)
+ ITEM_ID                                   NOT NULL CHAR(5)
+ PURCHASE_DATE                                      DATE
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CLIENT_ID                                 NOT NULL CHAR(5)
+ MEMBERSHIP                                         CHAR(20)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CLIENT_ID                                 NOT NULL CHAR(5)
+ CLASS_ID                                  NOT NULL CHAR(5)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CLIENT_ID                                 NOT NULL CHAR(5)
+ ART_DCPLN                                          VARCHAR2(20)
+ ENROLLED_LEN                                       NUMBER
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CLIENT_ID                                 NOT NULL CHAR(5)
+ IS_STUDENT                                         NUMBER(1)
+ IS_CUSTOMER                                        NUMBER(1)
+ CLIENT_FNAME                                       CHAR(10)
+ CLIENT_LNAME                                       CHAR(10)
+ ACCT_BAL                                           NUMBER
+ CLIENT_EMAIL                                       VARCHAR2(40)
+ CLIENT_PHONE                                       CHAR(10)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STAFF_ID                                  NOT NULL CHAR(5)
+ ITEM_ID                                   NOT NULL CHAR(5)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STAFF_ID                                  NOT NULL CHAR(5)
+ SHOWCASE                                           VARCHAR2(40)
+ COMMISSION                                         NUMBER
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STAFF_ID                                  NOT NULL CHAR(5)
+ CLASS_ID                                           CHAR(5)
+ CRIM_REC                                           NUMBER(1)
+ OFFC_HRS                                  NOT NULL VARCHAR2(11)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ STAFF_ID                                  NOT NULL CHAR(5)
+ IS_TEACHER                                         NUMBER(1)
+ IS_ARTIST                                          NUMBER(1)
+ STAFF_FNAME                               NOT NULL VARCHAR2(10)
+ STAFF_LNAME                               NOT NULL VARCHAR2(10)
+ ART_DCPLN                                          VARCHAR2(20)
+ SALARY                                    NOT NULL NUMBER
+ STORE_ID                                  NOT NULL CHAR(5)
+ STAFF_EMAIL                                        VARCHAR2(40)
+ STAFF_PHONE                                        CHAR(10)
+
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CLASS_ID                                  NOT NULL CHAR(5)
+ CLASS_NAME                                NOT NULL VARCHAR2(40)
+ CLASS_COST                                NOT NULL NUMBER
+
+
+ITEM_ ITEM_COLOR                                                                
+----- ----------                                                                
+90005 blue                                                                      
+90005 green                                                                     
+90005 grey                                                                      
+90005 red                                                                       
+90005 yellow                                                                    
+90006 black                                                                     
+90006 blue                                                                      
+90006 red                                                                       
+90006 white                                                                     
+90006 yellow                                                                    
+90011 blue                                                                      
+
+ITEM_ ITEM_COLOR                                                                
+----- ----------                                                                
+90011 green                                                                     
+90011 orange                                                                    
+90011 purple                                                                    
+90011 red                                                                       
+90011 yellow                                                                    
+
+16 rows selected.
+
+
+ITEM_ ITEM_NAME             ITEM_COST                                           
+----- -------------------- ----------                                           
+90001 sketchbook                   10                                           
+90002 pencil                       .5                                           
+90003 pen                           1                                           
+90004 eraser                        1                                           
+90005 watercolor paint              4                                           
+90006 acrylic paint                 5                                           
+90007 clay                          8                                           
+90008 carving knife                 6                                           
+90009 small paintbrush              3                                           
+90010 large paintbrush              4                                           
+90011 colored pencil               .6                                           
+
+ITEM_ ITEM_NAME             ITEM_COST                                           
+----- -------------------- ----------                                           
+90012 easel                        20                                           
+90013 small canvas                 10                                           
+90014 large canvas                 16                                           
+90015 vine charcoal                 4                                           
+90016 compressed charcoal           6                                           
+90017 Film reel                    12                                           
+90018 Sculpted piece               10                                           
+90019 Painting                      4                                           
+90020 Charcoal portrait             5                                           
+
+20 rows selected.
+
+
+STORE ITEM_   QUANTITY LAST_STOC                                                
+----- ----- ---------- ---------                                                
+00001 90001         25 01-JAN-26                                                
+00001 90002        200 01-JAN-26                                                
+00001 90003        100 01-JAN-26                                                
+00001 90004         50 01-JAN-26                                                
+00002 90011        250 01-JAN-26                                                
+00002 90001         88 01-JAN-26                                                
+00002 90003        130 01-JAN-26                                                
+00002 90015         65 01-JAN-26                                                
+00002 90016         58 01-JAN-26                                                
+00003 90008          8 01-JAN-26                                                
+00003 90005         38 01-JAN-26                                                
+
+STORE ITEM_   QUANTITY LAST_STOC                                                
+----- ----- ---------- ---------                                                
+00003 90012          6 01-JAN-26                                                
+00003 90013         19 01-JAN-26                                                
+00003 90014         12 01-JAN-26                                                
+00004 90007         23 01-JAN-26                                                
+
+15 rows selected.
+
+
+STORE CLASS TEACH CLASS_DAT CLASS_LENGTH                                        
+----- ----- ----- --------- ------------                                        
+00001 00302 10007 14-JAN-27            3                                        
+00002 00102 10003 14-JAN-27            2                                        
+00003 00104 10005 14-JAN-27            1                                        
+00004 00202 10001 14-JAN-27            2                                        
+
+
+STORE LOCATION             STORE_HRS                                            
+----- -------------------- -----------                                          
+00001 Arcata               09:00-18:30                                          
+00002 San Francisco        08:00-17:30                                          
+00003 New York             09:00-20:00                                          
+00004 Houston              10:00-19:30                                          
+00005 Chicago              08:00-16:00                                          
+00006 Los Angeles          09:00-18:00                                          
+00007 Brooklyn             10:00-20:00                                          
+00008 Guangzhou            08:00-16:45                                          
+00009 Lagos                09:30-18:30                                          
+00010 Chengdu              09:30-18:30                                          
+00011 Mumbai               10:00-18:30                                          
+
+STORE LOCATION             STORE_HRS                                            
+----- -------------------- -----------                                          
+00012 Sao Paulo            11:00-18:55                                          
+00013 Tokyo                08:15-14:30                                          
+00014 Paris                09:00-18:00                                          
+00015 Venice               09:30-17:30                                          
+
+15 rows selected.
+
+
+CLIEN ITEM_ PURCHASE_                                                           
+----- ----- ---------                                                           
+20002 90001 10-NOV-26                                                           
+20002 90002 10-NOV-26                                                           
+20006 90002 06-DEC-26                                                           
+20008 90004 07-DEC-26                                                           
+20004 90005 18-NOV-26                                                           
+20004 90009 18-NOV-26                                                           
+20004 90013 18-NOV-26                                                           
+
+7 rows selected.
+
+
+CLIEN MEMBERSHIP                                                                
+----- --------------------                                                      
+20002 Gold Member                                                               
+20004 C-Card Member                                                             
+20006 Lumberjack 5-Day                                                          
+20008                                                                           
+
+
+CLIEN CLASS                                                                     
+----- -----                                                                     
+20001 00202                                                                     
+20003 00302                                                                     
+20005 00102                                                                     
+20005 00104                                                                     
+20007 00104                                                                     
+20007 00202                                                                     
+
+6 rows selected.
+
+
+CLIEN ART_DCPLN            ENROLLED_LEN                                         
+----- -------------------- ------------                                         
+20001 Pottery                         2                                         
+20005 Animation                       1                                         
+20003 Sculpture                       3                                         
+20007 Sculpture                       2                                         
+
+
+CLIEN IS_STUDENT IS_CUSTOMER CLIENT_FNA CLIENT_LNA   ACCT_BAL                   
+----- ---------- ----------- ---------- ---------- ----------                   
+CLIENT_EMAIL                             CLIENT_PHO                             
+---------------------------------------- ----------                             
+20001          1           0 Eveline    Stevens      27921.86                   
+estev@gmail.com                          4971842630                             
+                                                                                
+20002          0           1 Megan      Astoria    88047.4754                   
+mast@gmail.com                           3719077368                             
+                                                                                
+20003          1           0 Phil       Sloan      42869.2081                   
+psloan@gmail.com                         7727959207                             
+                                                                                
+
+CLIEN IS_STUDENT IS_CUSTOMER CLIENT_FNA CLIENT_LNA   ACCT_BAL                   
+----- ---------- ----------- ---------- ---------- ----------                   
+CLIENT_EMAIL                             CLIENT_PHO                             
+---------------------------------------- ----------                             
+20004          0           1 Jaimee     Astoria    91183.5475                   
+jast@gmail.com                           2759218611                             
+                                                                                
+20005          1           0 James      Sloan      62139.4717                   
+jslo@gmail.com                           7843296464                             
+                                                                                
+20006          0           1 Simnee     Kirchen    52139.0895                   
+skirch@aol.com                           2557250380                             
+                                                                                
+
+CLIEN IS_STUDENT IS_CUSTOMER CLIENT_FNA CLIENT_LNA   ACCT_BAL                   
+----- ---------- ----------- ---------- ---------- ----------                   
+CLIENT_EMAIL                             CLIENT_PHO                             
+---------------------------------------- ----------                             
+20007          1           0 Benny      Lang       14418.5512                   
+blang@gmail.com                          2557819081                             
+                                                                                
+20008          0           1 Terrence   Howard     73655.4913                   
+thow@proton.me                           2862181194                             
+                                                                                
+
+8 rows selected.
+
+
+STAFF ITEM_                                                                     
+----- -----                                                                     
+10002 90017                                                                     
+10002 90020                                                                     
+10004 90018                                                                     
+10006 90019                                                                     
+10006 90020                                                                     
+10008 90020                                                                     
+
+6 rows selected.
+
+
+STAFF SHOWCASE                                 COMMISSION                       
+----- ---------------------------------------- ----------                       
+10002 Animated Short Film                             127                       
+10004 Stone Sculpture                                 400                       
+10006 Watercolor Paintings                              0                       
+10008 Monochrome Charcoal Art                          65                       
+
+
+STAFF CLASS   CRIM_REC OFFC_HRS                                                 
+----- ----- ---------- -----------                                              
+10001 00202          0 10:00-13:00                                              
+10005 00104          0 08:00-11:30                                              
+10003 00102          0 10:00-12:00                                              
+10007 00302          1 12:30-14:45                                              
+
+
+STAFF IS_TEACHER  IS_ARTIST STAFF_FNAM STAFF_LNAM ART_DCPLN                     
+----- ---------- ---------- ---------- ---------- --------------------          
+    SALARY STORE STAFF_EMAIL                              STAFF_PHON            
+---------- ----- ---------------------------------------- ----------            
+10001          1          0 Marge      Angelia    Sculpture                     
+54699.9294 00001 mangle@gmail.com                         5314257356            
+                                                                                
+10002          0          1 Tex        Karly      Animation                     
+51286.7099 00002 tkarl@gmail.com                          6726383952            
+                                                                                
+10003          1          0 Laurie     Tigre      Pottery                       
+49080.2483 00003 ltig@gmail.com                           5401608489            
+                                                                                
+
+STAFF IS_TEACHER  IS_ARTIST STAFF_FNAM STAFF_LNAM ART_DCPLN                     
+----- ---------- ---------- ---------- ---------- --------------------          
+    SALARY STORE STAFF_EMAIL                              STAFF_PHON            
+---------- ----- ---------------------------------------- ----------            
+10004          0          1 Berry      Caelie     Sculpture                     
+55111.6611 00004 bcael@gmail.com                          3802753223            
+                                                                                
+10005          1          0 Terrence   Knowles    Pottery                       
+55840.0189 00005 tknowl@gmail.com                         7318503768            
+                                                                                
+10006          0          1 Yanny      Laurels    Painting                      
+39926.1423 00006 yl1@aol.com                              6587476158            
+                                                                                
+
+STAFF IS_TEACHER  IS_ARTIST STAFF_FNAM STAFF_LNAM ART_DCPLN                     
+----- ---------- ---------- ---------- ---------- --------------------          
+    SALARY STORE STAFF_EMAIL                              STAFF_PHON            
+---------- ----- ---------------------------------------- ----------            
+10007          1          0 Todd       Stevens    Mound Making                  
+39927.8693 00007 wwc@aol.com                              6540807886            
+                                                                                
+10008          0          1 Robert     Caine      Animation                     
+48642.9595 00008 rscaine@gmail.com                        9266578195            
+                                                                                
+
+8 rows selected.
+
+
+CLASS CLASS_NAME                               CLASS_COST                       
+----- ---------------------------------------- ----------                       
+00101 Intro to Drawing                                 40                       
+00102 Intro to Pottery                                100                       
+00103 Intro to Painting                                80                       
+00104 Intro to Animation                               60                       
+00105 Color Theory                                     50                       
+00202 Advanced Sculpture                              110                       
+00201 Charcoal Drawing                                 75                       
+00203 Acrylic Painting                                 80                       
+00213 Watercolor Painting                              70                       
+00106 Shape and Space                                  50                       
+00204 Intermediate Animation                           65                       
+
+CLASS CLASS_NAME                               CLASS_COST                       
+----- ---------------------------------------- ----------                       
+00214 Advanced Animation                               70                       
+00107 Collage and Scrapbooking                         50                       
+00108 Woodcarving                                      90                       
+00302 Stone Sculpture                                 150                       
+
+15 rows selected.
+

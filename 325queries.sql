@@ -24,6 +24,8 @@ column "Membership"       format a18;
 column "Showcase"         format a25;
 break on "Client Name" skip 1;
 
+spool 325query-results.txt
+
 prompt Query 1: Show which items each client has purchased.
 select client_fname || ' ' || client_lname as "Client Name",
        item_name as "Item Name"
@@ -326,3 +328,6 @@ join store sto on st.store_id = sto.store_id
 where st.salary > 30000
   and (st.is_teacher = 1 or st.is_artist = 1)
 order by s.art_dcpln, "Client Name";
+
+@cleanup
+spool off
